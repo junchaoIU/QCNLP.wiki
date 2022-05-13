@@ -5,5 +5,5 @@ QCNLP 工具包主要面向解决中文 NLP 领域模型训练数据预处理、
 QCNLP 的 wiki 中有各个函数的详细的使用方法、注意事项、函数功能适用范围、样例代码等。
 
 主要包括如下几个模块:
-- [分词​](../../wiki/分词-说明文档)
-- [小工具​](../../wiki/小工具-说明文档)
+- [分词​](https://github.com/junchaoIU/QCNLP/wiki/分词-说明文档)
+- [小工具​](https://github.com/junchaoIU/QCNLP/wiki/小工具-说明文档)
